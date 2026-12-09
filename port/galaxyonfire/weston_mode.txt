@@ -1,0 +1,11 @@
+headless noop kiosk crusty_x11egl
+# The FIRST line above is the display mode the launchers use.
+# If the screen stays black or shows an OpenGL/EGL error, replace the first
+# line with the next option below, save, and try again. One at a time:
+#
+# headless noop kiosk crusty_x11egl     (default; confirmed on the RG34XX SP)
+# drm gl kiosk crusty_x11egl
+# headless noop kiosk crusty_glx_gl4es
+# drm gl kiosk system                    (last resort; did not work for Godot 4 on H700)
+#
+# After each try, open log.txt in this folder to see what happened.

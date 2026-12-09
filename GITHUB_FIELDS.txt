@@ -1,0 +1,28 @@
+Copy-paste values for GitHub
+============================
+
+Repository name:
+  galaxyonfire-portmaster
+
+Description (About box):
+  PortMaster port of TheWWWorm's Galaxy on Fire 1 native remake. One zip for all aarch64 handhelds (Anbernic H700, RK3326, TrimUI). Bring your own IPA.
+
+Website (About box):
+  https://github.com/TheWWWorm/galaxian
+
+Topics (About box):
+  portmaster  anbernic  rg34xxsp  rg35xx  rg40xx  trimui  handheld  godot  galaxy-on-fire  muos  knulli  retro-handheld
+
+Release tag:
+  v0.1.0
+
+Release title:
+  Galaxy on Fire PortMaster v0.1.0
+
+Release description:
+  (paste the contents of RELEASE_NOTES_v0.1.0.md)
+
+Release asset to attach:
+  GalaxyOnFire-PortMaster-AllDevices-v0.1.0.zip
+
+Tick:  "Set as a pre-release"

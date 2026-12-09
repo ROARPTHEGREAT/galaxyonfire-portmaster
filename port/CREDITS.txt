@@ -1,0 +1,39 @@
+CREDITS - Galaxy on Fire PortMaster port
+========================================
+
+ROARPTHEGREAT
+  Port packaging, testing and release
+  https://github.com/ROARPTHEGREAT
+
+TheWWWorm (Deniss)
+  Galaxy on Fire 1 native remake engine (Apache-2.0)
+  https://github.com/TheWWWorm
+  https://github.com/TheWWWorm/galaxian
+  Support the author: https://ko-fi.com/wwworm
+
+Fishlabs
+  Original Galaxy on Fire game. All game content and trademarks belong to
+  their rights holders. This is not an official Fishlabs release.
+
+The PortMaster team
+  https://portmaster.games
+
+binarycounter
+  Westonpack runtime (Weston + Crusty) that lets Godot 4 draw on these devices
+  https://github.com/binarycounter/Westonpack
+
+cbepx-me
+  Anbernic H700 Stock OS MOD
+  https://github.com/cbepx-me/Anbernic-H700-RG-xx-StockOS-Modification
+
+kai4man
+  PortMaster for Stock OS MOD
+
+The muOS community
+  https://muos.dev
+
+This is a community port, not affiliated with any of the above.
+The launcher scripts and docs in this package are MIT licensed (see
+galaxyonfire/licenses/LICENSE-port.txt). The included engine, gof1.arm64,
+is TheWWWorm's unmodified 1.2.0 release under Apache-2.0; its license and
+notices are in galaxyonfire/licenses/engine/. The game is not included.

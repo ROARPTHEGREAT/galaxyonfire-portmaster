@@ -1,0 +1,36 @@
+{
+  "version": 4,
+  "name": "galaxyonfire.zip",
+  "items": [
+    "GalaxyOnFire.sh",
+    "GalaxyOnFire-MenuMode.sh",
+    "galaxyonfire"
+  ],
+  "items_opt": [],
+  "attr": {
+    "title": "Galaxy on Fire (Native Remake)",
+    "porter": [
+      "ROARPTHEGREAT"
+    ],
+    "desc": "Independent Godot remake of Galaxy on Fire 1 (iPhone edition) by TheWWWorm (github.com/TheWWWorm). Campaign, free exploration, trading, Survival and Swarm, built from your own IPA. One package for all aarch64 devices. Port v0.1.0 by ROARPTHEGREAT.",
+    "inst": "Requires your own decrypted Galaxy on Fire 1 iPhone IPA (tested: 1.1.5). Put it in galaxyonfire/ipa/ and run GalaxyOnFire-MenuMode once to import.",
+    "genres": [
+      "action",
+      "simulation"
+    ],
+    "image": null,
+    "rtr": false,
+    "exp": true,
+    "runtime": [
+      "weston_pkg_0.2"
+    ],
+    "store": [],
+    "availability": "free",
+    "reqs": [
+      "aarch64"
+    ],
+    "arch": [
+      "aarch64"
+    ]
+  }
+}

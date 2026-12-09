@@ -1,0 +1,53 @@
+DEVICES - Galaxy on Fire PortMaster port (one zip for all devices)
+=================================================================
+The same files work on every device below. The launcher reads screen size,
+CPU, RAM and buttons from PortMaster and adjusts by itself.
+Needs: 64-bit ARM (aarch64), PortMaster, OpenGL ES 3. 32-bit devices stop
+with a message.
+
+CONFIRMED
+  Anbernic RG34XX SP (Stock OS MOD, PortMaster 2026-10-03 MOD), default settings.
+
+LIKELY TO WORK (same chip as the tested one: Allwinner H700, Mali-G31, 1-2 GB)
+  Anbernic RG28XX H, RG34XX H, RG35XX 2024 / H / PLUS / PRO / SP,
+  RG40XX H / V, RGCUBEXX, RG SP
+  Notes: screens are 640x480 (28XX, 35XX, 40XX), 720x480 (34XX), 720x720 (CUBEXX).
+  RGCUBEXX is square: Options -> Display -> Aspect ratio.
+  Models with no L2/R2 (35XX SP, RG SP, 28XX H and others) are detected
+  automatically and get a different layout:
+      Select = Missiles,  Menu/Function = Boost
+      You lose Autopilot and Time acceleration. Everything else (flying,
+      firing, weapons, docking, menus) works.
+  1 GB models: the first IPA import may run out of memory. See
+  "IMPORT ON A PC" in README_FIRST.txt.
+
+MIGHT WORK, SLOWER (Rockchip RK3326, Mali-G31 but weaker CPU)
+  BatleXP G350, GKD Pixel 2
+  Expect a low frame rate. Use Options -> Display -> Frame rate limit 30 and
+  turn off the extras under Options -> Display -> Flight display.
+
+UNCERTAIN (different chips / firmware, Weston mode may need changing)
+  Anbernic RG Vita Pro (1280x720, big screen: Frame rate limit 30)
+  TrimUI Brick, Brick Pro, Smart Pro (Allwinner A133P, PowerVR GPU; 1024x768 / 1280x720)
+  If the screen stays black, open galaxyonfire/log.txt and try the other
+  lines in galaxyonfire/weston_mode.txt, one at a time.
+  If the log still shows an EGL error with every mode, this port cannot run
+  on that device yet.
+
+DEVICES WITH TWO REAL ANALOG STICKS (RG40XX H, RG35XX PLUS-style sticks, ...)
+  Optional: set the first line of galaxyonfire/profile.txt to  pad  so the game
+  reads the controller itself (right stick steers, left stick strafes).
+
+YOUR OWN BUTTON LAYOUT
+  Copy galaxyonfire/gof_keys.gptk to galaxyonfire/gof_keys_custom.gptk and edit
+  it. If that file exists, it is always used instead of the automatic choice.
+
+REPORTING
+  Open a "Device test report" issue:
+  https://github.com/ROARPTHEGREAT/galaxyonfire-portmaster/issues
+  Include device, firmware + version, which launcher, the first line of
+  weston_mode.txt and profile.txt, and attach galaxyonfire/log.txt.
+  Never attach your IPA or the conf folder.
+
+Port by ROARPTHEGREAT - https://github.com/ROARPTHEGREAT
+Engine by TheWWWorm   - https://github.com/TheWWWorm

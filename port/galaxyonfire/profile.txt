@@ -1,0 +1,11 @@
+keys
+# Button layout for the "Galaxy on Fire" launcher. Change the FIRST line to one of:
+#
+# keys  Default. Works on every device, including D-pad-only ones like the RG34XX SP.
+#       Buttons are turned into keyboard keys; D-pad steers, L1/R1 = slower/faster.
+# pad   The game reads your controller itself. Right stick steers, left stick
+#       strafes, D-pad up/down = throttle. Only for devices with TWO analog sticks.
+# auto  Uses pad if PortMaster reports two sticks, otherwise keys.
+#       Careful: PortMaster reports 2 sticks on the RG34XX SP, which has none.
+#
+# "Galaxy on Fire Menu Mode" always uses pad, whatever this file says.

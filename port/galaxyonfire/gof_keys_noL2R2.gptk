@@ -1,0 +1,28 @@
+back = f
+start = enter
+guide = shift
+
+a = space
+b = esc
+x = q
+y = e
+
+l1 = s
+r1 = w
+l3 = c
+r3 = f5
+
+up = up
+down = down
+left = left
+right = right
+
+left_analog_up = w
+left_analog_down = s
+left_analog_left = a
+left_analog_right = d
+
+right_analog_up = up
+right_analog_down = down
+right_analog_left = left
+right_analog_right = right
