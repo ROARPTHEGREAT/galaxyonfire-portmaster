@@ -106,6 +106,16 @@ See [CREDITS.md](CREDITS.md). This is a community port and isn't affiliated with
 
 The launcher scripts, button maps and docs in this repo are licensed under [MIT](LICENSE). The included engine binary in release zips is TheWWWorm's unmodified release under Apache-2.0, with its license and notices in `galaxyonfire/licenses/engine/`. Galaxy on Fire game content isn't included and isn't covered by either license.
 
+## Main contributor
+
+<table>
+  <tr>
+    <td align="center"><a href="https://github.com/ROARPTHEGREAT"><img src="https://github.com/ROARPTHEGREAT.png?size=160" alt="ROARPTHEGREAT" width="80" height="80"><br><b>ROARPTHEGREAT</b></a><br><sub>Port creator and maintainer</sub></td>
+  </tr>
+</table>
+
+Want to help? Read the [contributing guide](https://github.com/ROARPTHEGREAT/.github/blob/main/CONTRIBUTING.md).
+
 ## More ports
 
 <table>
