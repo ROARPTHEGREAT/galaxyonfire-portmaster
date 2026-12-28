@@ -10,7 +10,7 @@ A [PortMaster](https://portmaster.games) port by [ROARPTHEGREAT](https://github.
 
 [![Latest release](https://img.shields.io/github/v/release/ROARPTHEGREAT/galaxyonfire-portmaster?style=flat-square&label=release&color=2ea44f)](https://github.com/ROARPTHEGREAT/galaxyonfire-portmaster/releases/latest) [![Downloads](https://img.shields.io/github/downloads/ROARPTHEGREAT/galaxyonfire-portmaster/total?style=flat-square&color=1f6feb)](https://github.com/ROARPTHEGREAT/galaxyonfire-portmaster/releases) ![Tested on RG34XXSP](https://img.shields.io/badge/tested_on-RG34XXSP-8957e5?style=flat-square) [![License: MIT](https://img.shields.io/badge/license-MIT-6e7681?style=flat-square)](LICENSE)
 
-[**Download**](https://github.com/ROARPTHEGREAT/galaxyonfire-portmaster/releases/latest) &nbsp;·&nbsp; [**Install**](#install) &nbsp;·&nbsp; [**Report a problem**](https://github.com/ROARPTHEGREAT/galaxyonfire-portmaster/issues) &nbsp;·&nbsp; [**More ports**](#more-ports)
+[**Download**](https://github.com/ROARPTHEGREAT/galaxyonfire-portmaster/releases/latest) &nbsp;·&nbsp; [**Install**](#install) &nbsp;·&nbsp; [**Wiki guide**](https://github.com/ROARPTHEGREAT/ROARPTHEGREAT/wiki/Galaxy-on-Fire) &nbsp;·&nbsp; [**Report a problem**](https://github.com/ROARPTHEGREAT/galaxyonfire-portmaster/issues) &nbsp;·&nbsp; [**More ports**](#more-ports)
 
 </div>
 
